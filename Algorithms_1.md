@@ -29,7 +29,7 @@
 
 + insertion sort 需要$c_1n^2$時間去排序$n$個物件; merge sort則需要$c_2nlg(n)$時間。通常$c_1 < c_2$，$lg$就當是natural log的縮寫。假設最強工程師用machine code去設計insertion sort，和一個一般的工程師用高階語言經過編譯設計merge sort，結果$c_1 = 2$而$c_2 = 50$。
 + 我們讓性能較好的Computer A(每秒鐘運行一百億個指令)跑insertion sort和性能較差的Computer B(每秒運行一千萬個指令)跑merge sort去做比較。Computer A的速度是Computer B的一千倍。
-+ 各跑一千萬比($10^7$)相同的數字(假設每個數字是8B那總共大約是80MB，不會站太大記憶體)。
++ 各跑一千萬比($10^7$)相同的數字(假設每個數字是8B那總共大約是80MB，不會佔太大記憶體)。
 
 Computer A: $\frac{2\cdot(10^7)^2 instructions}{10^{10} instructions/second}=20,000$ seconds (more than 5.5 hours)
 
